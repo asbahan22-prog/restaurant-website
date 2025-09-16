@@ -1,0 +1,8 @@
+(self["webpackChunk_canva_web"] = self["webpackChunk_canva_web"] || []).push([[26329],{
+
+/***/ 512401:
+function(_, __, __webpack_require__) {__webpack_require__.n_x = __webpack_require__.n;const __web_req__ = __webpack_require__;__web_req__(905716);self._456c437108d2d2713799e19380be528d = self._456c437108d2d2713799e19380be528d || {};(function(__c) {__c.Sy=class extends Error{};__c.Qec=class extends __c.Sy{constructor(...a){super(...a);this.mWa=!0}};__c.Rec=class extends __c.Sy{};__c.Sec=class extends __c.Sy{};__c.Tec=class extends __c.Qec{};__c.Ty=class extends __c.Qec{constructor(a,b){super(a);this.DDa=b}};
+}).call(self, self._456c437108d2d2713799e19380be528d);}
+
+}])
+//# sourceMappingURL=sourcemaps/e9427fb81c78a98d.js.map

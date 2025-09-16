@@ -1,0 +1,217 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: blue;
+  background-color: chartreuse;
+}
+
+/* Header */
+header {
+  background: #000;
+  color: #fff;
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: aqua;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color:green;
+}
+
+/* Hero Section */
+.hero {
+  background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+  position: relative;
+}
+
+.hero .overlay{
+  font-size: 48px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  
+}
+
+.hero-content p {
+  position: relative;
+  z-index: 1;
+}
+.hero h2 {
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+/* .hero::before {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+} */
+
+.btn {
+  background-color: #ff6347;
+  color: #fff;
+  padding: 5px 30px ;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color:purple;
+}
+.quote {
+    padding: 50px 20px;
+    background: #222;
+    text-align: center;
+    font-style: italic;
+    font-size: 1.3rem;
+    color: darkolivegreen;
+border-left: 5px solid;
+display: inline-block;
+padding-left: 15px;
+}
+
+/* Menu section */
+.menu {
+
+    padding: 60px 20px;
+    text-align:center;
+    background: lightblue;
+}
+.menu  h2 {
+margin-bottom: 30px;
+font-size: 2.5rem;
+
+}
+.menu-items{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    
+}
+.menu .item  {
+    padding: 15px;
+    border-radius: 10px;
+    width: 250px;
+    transition: transform 0.3s;box-shadow: #222;
+
+}
+.menu .item h3 {
+    margin-bottom: 10px;
+    color: #000;
+}
+.menu .item span {
+    color: blueviolet;
+    font-weight: bold;
+}
+
+.rectangle-img{
+    width:200px ;
+  height: 100px;
+  object-fit: cover;
+  border: 2px solid;
+  
+
+
+}
+
+
+
+/* Menu Section */
+/* .menu-items {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 0 20px 40px;
+}
+
+.menu-item {
+  background-image: url(/Pizza-3007395.jpg);
+  padding: 20px;
+  border-radius: 8px;
+  width: 280px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.menu-item h3 {
+  margin-bottom: 10px;
+}
+
+.menu-item span {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #ff6347;
+}
+
+About Section */
+#about {
+  background: #f1f1f1;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.about-text {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 18px;
+}
+
+/* Contact Section */
+#contact {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+#contact p {
+  margin: 10px 0;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #ccc;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 14px;
+}

@@ -1,0 +1,8 @@
+
+*/ {
+    background-image: url(\\wsl.localhost\Ubuntu\home\amina\Development\nicebg.jpg);
+  
+  padding: 20px 0;
+  color: white;
+}
+}
